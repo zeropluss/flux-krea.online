@@ -1,0 +1,46 @@
+# FLUX.1 Krea Online
+
+> FLUX.1 Krea is a revolutionary open-source AI image generation model jointly developed by Black Forest Labs and Krea AI. Through advanced rectified flow transformer architecture and "opinionated" training methodology, FLUX.1 Krea overcomes the "AI appearance" issues in traditional AI image generation, delivering photorealistic image generation experiences.
+
+FLUX.1 Krea features a 12-billion parameter rectified flow transformer architecture, optimised through guidance distillation technology, significantly improving inference efficiency whilst maintaining high-quality output. The model supports mid-range hardware operation, lowering the technical barrier for AI image generation. Its fully open-source nature promotes democratisation of technology, providing powerful AI creation tools for global researchers, developers, and creators.
+
+## Core Features
+
+- [Features](https://flux-krea.online/pages/features.html): Detailed introduction to FLUX.1 Krea's six core capabilities, including overcoming AI appearance, photorealistic quality, open-source architecture, etc.
+- [Gallery](https://flux-krea.online/pages/gallery.html): Curated collection of FLUX.1 Krea generated images, showcasing model performance across different styles and scenarios
+- [Tutorials](https://flux-krea.online/pages/tutorials.html): Complete learning path from beginner to expert, including installation, configuration, usage tips, and advanced applications
+
+## Quick Experience
+
+- [Online Experience](https://black-forest-labs-flux-1-krea-dev.hf.space): No installation required, experience FLUX.1 Krea's powerful capabilities directly in your browser, with support for real-time image generation and parameter adjustment
+
+## Development Resources
+
+- [Model Download](https://flux-krea.online/pages/download.html): Free download of FLUX.1 Krea model weights, including detailed installation guides and system requirements
+- [API Documentation](https://flux-krea.online/pages/api.html): Complete developer integration guide, supporting Python SDK, REST API, and other integration methods
+- [GitHub Repository](https://github.com/krea-ai/flux-krea): Source code, technical documentation, and community contributions
+- [HuggingFace](https://huggingface.co/black-forest-labs/FLUX.1-Krea-dev): Official model weights download and technical resources
+
+## Community Support
+
+- [Community Forum](https://flux-krea.online/pages/community.html): User exchange, technical discussions, and artwork sharing platform
+- [About Us](https://flux-krea.online/pages/about.html): Learn about FLUX.1 Krea's development history, technical vision, and partnerships
+
+## Technical Specifications
+
+- **Parameter Scale**: 12 billion parameters
+- **Architecture**: Rectified Flow Transformer
+- **Training Method**: Guidance distillation technology
+- **Hardware Requirements**: 8GB+ VRAM (minimum), 16GB+ VRAM (recommended)
+- **Supported Platforms**: CUDA, ROCm, CPU
+- **Compatible Frameworks**: PyTorch, Diffusers, ComfyUI
+- **Licence**: FLUX.1 [dev] Non-commercial Licence
+
+## Key Advantages
+
+- **Photorealistic Quality**: Overcomes traditional "AI appearance" issues
+- **Open Source**: Fully accessible model weights and documentation
+- **Efficient Performance**: Optimised for mid-range hardware
+- **Precise Control**: Excellent prompt adherence and customisation
+- **Professional Integration**: Compatible with industry-standard tools
+- **Active Community**: Global developer and creator support network

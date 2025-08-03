@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FLUX.1 Krea - Revolutionary open-source AI image generation model by Black Forest Labs & Krea AI. Experience photorealistic image generation that overcomes AI appearance issues.">
+    <meta name="keywords" content="FLUX.1 Krea, AI image generation, photorealistic AI, open source model, Black Forest Labs, Krea AI, text to image, AI art, machine learning">
+    <meta name="author" content="FLUX Krea Online">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="FLUX.1 Krea - Revolutionary Open-Source AI Image Generation Model">
+    <meta property="og:description" content="Experience photorealistic AI image generation that overcomes the AI appearance problem. Free, open-source, and optimised for mid-range hardware.">
+    <meta property="og:image" content="https://flux-krea.online/assets/images/og-image.jpg">
+    <meta property="og:url" content="https://flux-krea.online">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="FLUX Krea Online">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="FLUX.1 Krea - Revolutionary AI Image Generation">
+    <meta name="twitter:description" content="Open-source AI model delivering photorealistic images without AI appearance issues">
+    <meta name="twitter:image" content="https://flux-krea.online/assets/images/twitter-card.jpg">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://flux-krea.online">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <!-- PWA Manifest (only for HTTP/HTTPS) -->
+    <script>
+        if (location.protocol === 'http:' || location.protocol === 'https:') {
+            const manifestLink = document.createElement('link');
+            manifestLink.rel = 'manifest';
+            manifestLink.href = 'site.webmanifest';
+            document.head.appendChild(manifestLink);
+        }
+    </script>
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" as="style">
+    <link rel="preload" href="assets/css/main.css" as="style">
+    
+    <!-- Stylesheets -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/main.css">
+    
+    <!-- Analytics Code -->
+    <script defer data-domain="flux-krea.online" src="https://click.pageview.click/js/script.js"></script>
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CKP9HQ563Z"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-CKP9HQ563Z');
+    </script>
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "FLUX.1 Krea",
+        "description": "Open-source AI image generation model providing photorealistic image generation technology",
+        "url": "https://flux-krea.online",
+        "applicationCategory": "AI Image Generation",
+        "operatingSystem": "Cross-platform",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+        },
+        "creator": {
+            "@type": "Organization",
+            "name": "Black Forest Labs & Krea AI",
+            "url": "https://blackforestlabs.ai"
+        },
+        "downloadUrl": "https://huggingface.co/black-forest-labs/FLUX.1-Krea-dev",
+        "softwareVersion": "1.0",
+        "datePublished": "2024-08-01",
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.8",
+            "ratingCount": "256"
+        },
+        "featureList": [
+            "Photorealistic image generation",
+            "Overcome AI appearance issues", 
+            "Open-source model weights",
+            "Mid-range hardware support",
+            "Cross-platform compatibility"
+        ]
+    }
+    </script>
+    
+    <!-- FAQ Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "What is FLUX.1 Krea?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "FLUX.1 Krea is a revolutionary open-source AI image generation model jointly developed by Black Forest Labs and Krea AI, featuring a 12-billion parameter rectified flow transformer architecture specifically designed to overcome the 'AI appearance' issues in traditional AI image generation."
+                }
+            },
+            {
+                "@type": "Question", 
+                "name": "What are the advantages of FLUX.1 Krea?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "FLUX.1 Krea's main advantages include: photorealistic output, overcoming AI appearance issues, fully open-source, mid-range hardware support, efficient inference speed, and precise prompt adherence capabilities."
+                }
+            }
+        ]
+    }
+    </script>
+    
+    <title>FLUX.1 Krea - Revolutionary Open-Source AI Image Generation Model | Photorealistic | Black Forest Labs</title>
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="logo">
+                <img src="favicon.png" alt="FLUX.1 Krea" style="height: 40px; width: 40px; vertical-align: middle;">
+                <span style="margin-left: 0.5rem; font-weight: 700; color: var(--primary-color);">FLUX.1 Krea</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="pages/features.html" class="nav-link">Features</a></li>
+                <li><a href="pages/gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="pages/tutorials.html" class="nav-link">Tutorials</a></li>
+                <li><a href="pages/download.html" class="nav-link">Download</a></li>
+                <li><a href="pages/api.html" class="nav-link">API</a></li>
+                <li><a href="pages/community.html" class="nav-link">Community</a></li>
+                <li><a href="pages/about.html" class="nav-link">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content fade-in-up">
+                <h1 class="hero-title gradient-text">FLUX.1 Krea AI Image Generation Model</h1>
+                <p class="hero-subtitle">
+                    A revolutionary open-source AI image generation model jointly developed by Black Forest Labs and Krea AI. 
+                    FLUX.1 Krea overcomes traditional "AI appearance" issues, delivering unprecedented photorealistic image generation experiences. 
+                    This opinionated AI model utilises advanced rectified flow transformer architecture to bring users diverse, 
+                    visually stunning creative image generation solutions.
+                </p>
+                <div class="hero-actions">
+                    <a href="https://black-forest-labs-flux-1-krea-dev.hf.space" 
+                       target="_blank" 
+                       rel="noopener" 
+                       class="btn btn-primary shine-effect">🚀 Try Online</a>
+                    <a href="pages/gallery.html" class="btn btn-outline glow-effect">View Examples</a>
+                    <a href="pages/download.html" class="btn btn-outline">Free Download</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Features Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title gradient-text">FLUX.1 Krea Core Advantages</h2>
+            <p class="section-subtitle">
+                FLUX.1 Krea, as a next-generation open-source AI image generation model, sets new industry standards 
+                in image quality, realism, and innovation. Through its unique "opinionated" training methodology, 
+                FLUX.1 Krea effectively addresses common issues in traditional AI image generation.
+            </p>
+            
+            <div class="features-grid">
+                <div class="feature-card fade-in-up floating-animation">
+                    <div class="feature-icon">🎨</div>
+                    <h3 class="card-title">Overcome AI Appearance</h3>
+                    <div class="card-content">
+                        FLUX.1 Krea effectively overcomes "AI appearance" issues in traditional AI image generation through innovative training methods, 
+                        including over-saturated textures, waxy skin, and blurred backgrounds. Every generated image features highly unique aesthetic characteristics, 
+                        delivering natural, realistic visual effects that are indistinguishable from professional photography.
+                    </div>
+                </div>
+
+                <div class="feature-card fade-in-up floating-animation" style="animation-delay: 0.2s;">
+                    <div class="feature-icon">📸</div>
+                    <h3 class="card-title">Photorealistic Quality</h3>
+                    <div class="card-content">
+                        Utilising advanced rectified flow transformer architecture with 12 billion parameters, FLUX.1 Krea generates images 
+                        with exceptional detail and realism. From skin texture to lighting effects, from material properties to spatial depth, 
+                        every element achieves professional photography standards, making AI-generated content virtually indistinguishable from reality.
+                    </div>
+                </div>
+
+                <div class="feature-card fade-in-up floating-animation" style="animation-delay: 0.4s;">
+                    <div class="feature-icon">🔓</div>
+                    <h3 class="card-title">Open Source Architecture</h3>
+                    <div class="card-content">
+                        FLUX.1 Krea adopts a fully open-source model, with model weights freely available on platforms like HuggingFace. 
+                        This openness promotes technological democratisation, enabling global researchers, developers, and creators 
+                        to access powerful AI creation tools and drive innovation in the AI image generation field.
+                    </div>
+                </div>
+
+                <div class="feature-card fade-in-up floating-animation" style="animation-delay: 0.6s;">
+                    <div class="feature-icon">⚡</div>
+                    <h3 class="card-title">Efficient Performance</h3>
+                    <div class="card-content">
+                        Through guidance distillation technology optimisation, FLUX.1 Krea maintains high-quality output whilst significantly improving inference efficiency. 
+                        The model supports mid-range hardware operation, lowering the technical barrier for AI image generation, 
+                        allowing users without high-end GPU setups to enjoy powerful image generation capabilities.
+                    </div>
+                </div>
+
+                <div class="feature-card fade-in-up floating-animation" style="animation-delay: 0.8s;">
+                    <div class="feature-icon">🎯</div>
+                    <h3 class="card-title">Precise Prompt Following</h3>
+                    <div class="card-content">
+                        FLUX.1 Krea demonstrates excellent prompt adherence capabilities, accurately understanding and executing user text descriptions. 
+                        Whether generating specific scenes, characters, styles, or complex compositional requirements, 
+                        the model can precisely capture user intent and translate it into high-quality visual output.
+                    </div>
+                </div>
+
+                <div class="feature-card fade-in-up floating-animation" style="animation-delay: 1.0s;">
+                    <div class="feature-icon">🔧</div>
+                    <h3 class="card-title">Flexible Integration</h3>
+                    <div class="card-content">
+                        FLUX.1 Krea is compatible with popular tools like ComfyUI and Diffusers, supporting multiple integration methods including Python SDK and REST API. 
+                        Developers can easily integrate the model into existing workflows, creating customised AI image generation applications 
+                        that meet diverse business and creative needs.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Specifications Section -->
+    <section class="section" style="background: var(--bg-secondary);">
+        <div class="container">
+            <h2 class="section-title">FLUX.1 Krea Technical Specifications</h2>
+            <p class="section-subtitle">
+                Explore the technical architecture and performance parameters of FLUX.1 Krea. 
+                These advanced technical features ensure the model's exceptional performance.
+            </p>
+            
+            <div class="grid grid-2">
+                <div class="card">
+                    <h3 class="card-title">Model Architecture</h3>
+                    <div class="card-content">
+                        <strong>Parameter Scale:</strong> 12 billion parameters<br>
+                        <strong>Architecture Type:</strong> Rectified Flow Transformer<br>
+                        <strong>Training Method:</strong> Guidance distillation technology<br>
+                        <strong>Input Resolution:</strong> Supports 0.1MP to 2MP<br>
+                        <strong>Output Formats:</strong> PNG, JPEG, WebP<br>
+                        <strong>Colour Space:</strong> RGB, sRGB
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3 class="card-title">Performance Metrics</h3>
+                    <div class="card-content">
+                        <strong>Human Preference Score:</strong> ELO 1011<br>
+                        <strong>Inference Speed:</strong> 10-30 seconds/image<br>
+                        <strong>Memory Requirements:</strong> 8GB+ VRAM<br>
+                        <strong>Supported Platforms:</strong> CUDA, ROCm, CPU<br>
+                        <strong>Compatible Frameworks:</strong> PyTorch, Diffusers, ComfyUI<br>
+                        <strong>Licence Type:</strong> FLUX.1 [dev] Non-commercial Licence
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Scenarios Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">FLUX.1 Krea Application Scenarios</h2>
+            <p class="section-subtitle">
+                FLUX.1 Krea's powerful capabilities and flexibility make it suitable for various professional 
+                and creative scenarios, providing AI image generation solutions for different industries.
+            </p>
+            
+            <div class="grid grid-3">
+                <div class="card">
+                    <h3 class="card-title">Creative Design</h3>
+                    <div class="card-content">
+                        Provides unlimited creative inspiration for graphic designers, illustrators, and artists. 
+                        FLUX.1 Krea can quickly generate concept art, visual references, and artistic creations, 
+                        significantly accelerating the creative design process and helping designers explore new visual possibilities.
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3 class="card-title">Commercial Marketing</h3>
+                    <div class="card-content">
+                        Generate high-quality marketing visuals, product photography, and advertising materials. 
+                        Whether for e-commerce platforms, social media marketing, or brand promotion, 
+                        FLUX.1 Krea delivers professional-grade images that meet commercial standards.
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3 class="card-title">Content Creation</h3>
+                    <div class="card-content">
+                        Perfect for content creators, bloggers, and media professionals who need diverse visual content. 
+                        From blog illustrations to social media posts, FLUX.1 Krea provides customised image solutions 
+                        that enhance content appeal and engagement.
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3 class="card-title">Educational Resources</h3>
+                    <div class="card-content">
+                        Create educational illustrations, scientific visualisations, and teaching materials. 
+                        FLUX.1 Krea helps educators and researchers generate clear, accurate visual aids 
+                        that enhance learning experiences and knowledge transfer.
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3 class="card-title">Game Development</h3>
+                    <div class="card-content">
+                        Generate concept art, character designs, environment textures, and game assets. 
+                        FLUX.1 Krea accelerates the game development pipeline by providing high-quality visual elements 
+                        that can be used directly or as reference for further development.
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <h3 class="card-title">Research & Development</h3>
+                    <div class="card-content">
+                        Support AI research, computer vision studies, and academic projects. 
+                        As an open-source model, FLUX.1 Krea enables researchers to explore new applications, 
+                        conduct comparative studies, and advance the field of AI image generation.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Comparison Section -->
+    <section class="section" style="background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)); color: white;">
+        <div class="container">
+            <h2 class="section-title" style="color: white;">Why Choose FLUX.1 Krea?</h2>
+            <p class="section-subtitle" style="color: rgba(255, 255, 255, 0.9);">
+                Compared to other AI image generation models, FLUX.1 Krea offers unique advantages 
+                that make it the preferred choice for professionals and creators worldwide.
+            </p>
+            
+            <div class="grid grid-2" style="gap: 3rem; margin-top: 3rem;">
+                <div class="card" style="background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.2);">
+                    <h3 style="color: white; margin-bottom: 1.5rem;">Competitive Advantages</h3>
+                    <ul style="list-style: none; padding: 0; color: rgba(255, 255, 255, 0.9);">
+                        <li style="margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+                            <span style="color: #fbbf24;">✨</span>
+                            <span>Superior photorealism compared to Stable Diffusion</span>
+                        </li>
+                        <li style="margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+                            <span style="color: #fbbf24;">🚀</span>
+                            <span>Faster inference speed than DALL-E</span>
+                        </li>
+                        <li style="margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+                            <span style="color: #fbbf24;">🔓</span>
+                            <span>Open-source unlike Midjourney</span>
+                        </li>
+                        <li style="margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+                            <span style="color: #fbbf24;">💰</span>
+                            <span>Cost-effective solution for businesses</span>
+                        </li>
+                        <li style="margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+                            <span style="color: #fbbf24;">🔧</span>
+                            <span>Extensive customisation capabilities</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="card" style="background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.2);">
+                    <h3 style="color: white; margin-bottom: 1.5rem;">Community Benefits</h3>
+                    <ul style="list-style: none; padding: 0; color: rgba(255, 255, 255, 0.9);">
+                        <li style="margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+                            <span style="color: #10b981;">🌍</span>
+                            <span>Global developer community support</span>
+                        </li>
+                        <li style="margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+                            <span style="color: #10b981;">📚</span>
+                            <span>Comprehensive documentation and tutorials</span>
+                        </li>
+                        <li style="margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+                            <span style="color: #10b981;">🔄</span>
+                            <span>Regular updates and improvements</span>
+                        </li>
+                        <li style="margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+                            <span style="color: #10b981;">🤝</span>
+                            <span>Active collaboration with research institutions</span>
+                        </li>
+                        <li style="margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+                            <span style="color: #10b981;">💡</span>
+                            <span>Continuous innovation and feature development</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="section-title" style="color: white;">Start Your FLUX.1 Krea Journey</h2>
+                <p style="color: rgba(255, 255, 255, 0.9); font-size: 1.2rem; margin-bottom: 2rem;">
+                    Experience the future of AI image generation. Create stunning, photorealistic images with just text prompts.
+                </p>
+                <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                    <a href="https://black-forest-labs-flux-1-krea-dev.hf.space" 
+                       target="_blank" 
+                       rel="noopener" 
+                       class="btn btn-outline" 
+                       style="border-color: white; color: white;">
+                        Try Online Now
+                    </a>
+                    <a href="pages/download.html" 
+                       class="btn" 
+                       style="background: white; color: var(--primary-color);">
+                        Download Free
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>FLUX.1 Krea</h3>
+                    <p>Revolutionary open-source AI image generation model delivering photorealistic results.</p>
+                    <div class="social-links">
+                        <a href="https://github.com/krea-ai/flux-krea" target="_blank" rel="noopener" title="GitHub Repository">GitHub</a>
+                        <a href="https://huggingface.co/black-forest-labs/FLUX.1-Krea-dev" target="_blank" rel="noopener" title="HuggingFace Model">HuggingFace</a>
+                        <a href="mailto:contact@flux-krea.online" title="Contact us">Contact</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Features</h4>
+                    <ul>
+                        <li><a href="pages/features.html" title="Explore FLUX.1 Krea features">Core Features</a></li>
+                        <li><a href="pages/gallery.html" title="View image examples">Image Gallery</a></li>
+                        <li><a href="pages/tutorials.html" title="Learn how to use">Tutorials</a></li>
+                        <li><a href="pages/api.html" title="Developer resources">API Documentation</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="pages/download.html" title="Download model weights">Download</a></li>
+                        <li><a href="pages/community.html" title="Join community">Community</a></li>
+                        <li><a href="pages/about.html" title="Learn about the project">About</a></li>
+                        <li><a href="sitemap.xml" title="View complete sitemap">Sitemap</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="pages/privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="pages/terms-of-service.html">Terms of Service</a></li>
+                        <li><a href="pages/cookie-policy.html">Cookie Policy</a></li>
+                        <li><a href="robots.txt">Robots.txt</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 FLUX Krea Online. Open-source AI image generation model.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

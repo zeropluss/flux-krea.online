@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create Circular Logo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background: #f0f0f0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .logo-preview {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .circular-logo {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #6366f1;
+            box-shadow: 0 4px 20px rgba(99, 102, 241, 0.3);
+        }
+        .sizes {
+            display: flex;
+            justify-content: space-around;
+            margin: 30px 0;
+            flex-wrap: wrap;
+        }
+        .size-item {
+            text-align: center;
+            margin: 10px;
+        }
+        .size-item img {
+            border-radius: 50%;
+            border: 2px solid #6366f1;
+            margin-bottom: 5px;
+        }
+        canvas {
+            display: none;
+        }
+        .download-section {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .btn {
+            background: #6366f1;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn:hover {
+            background: #5855eb;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>FLUX-KREA 圆形Logo生成器</h1>
+        
+        <div class="logo-preview">
+            <h3>原始Logo预览</h3>
+            <img id="originalLogo" src="favicon.png" alt="Original Logo" style="max-width: 200px; border: 2px solid #ddd;">
+        </div>
+        
+        <div class="logo-preview">
+            <h3>圆形Logo预览</h3>
+            <img id="circularPreview" class="circular-logo" alt="Circular Logo">
+        </div>
+        
+        <div class="sizes">
+            <div class="size-item">
+                <img id="logo16" width="16" height="16" alt="16x16">
+                <div>16x16 (favicon)</div>
+            </div>
+            <div class="size-item">
+                <img id="logo32" width="32" height="32" alt="32x32">
+                <div>32x32 (favicon)</div>
+            </div>
+            <div class="size-item">
+                <img id="logo64" width="64" height="64" alt="64x64">
+                <div>64x64 (标准)</div>
+            </div>
+            <div class="size-item">
+                <img id="logo128" width="128" height="128" alt="128x128">
+                <div>128x128 (高清)</div>
+            </div>
+        </div>
+        
+        <div class="download-section">
+            <h3>下载圆形Logo</h3>
+            <a id="download16" class="btn" download="favicon-16x16.png">下载 16x16</a>
+            <a id="download32" class="btn" download="favicon-32x32.png">下载 32x32</a>
+            <a id="download64" class="btn" download="favicon.png">下载 64x64</a>
+            <a id="download128" class="btn" download="logo-circular.png">下载 128x128</a>
+        </div>
+        
+        <!-- Hidden canvases for processing -->
+        <canvas id="canvas16" width="16" height="16"></canvas>
+        <canvas id="canvas32" width="32" height="32"></canvas>
+        <canvas id="canvas64" width="64" height="64"></canvas>
+        <canvas id="canvas128" width="128" height="128"></canvas>
+        <canvas id="canvasPreview" width="200" height="200"></canvas>
+    </div>
+
+    <script>
+        function createCircularLogo(canvas, img, size) {
+            const ctx = canvas.getContext('2d');
+            
+            // 清除画布
+            ctx.clearRect(0, 0, size, size);
+            
+            // 创建圆形裁剪路径
+            ctx.beginPath();
+            ctx.arc(size/2, size/2, size/2, 0, 2 * Math.PI);
+            ctx.clip();
+            
+            // 绘制图片
+            ctx.drawImage(img, 0, 0, size, size);
+            
+            return canvas.toDataURL('image/png');
+        }
+        
+        function setupDownload(buttonId, dataUrl, filename) {
+            const button = document.getElementById(buttonId);
+            button.href = dataUrl;
+            button.download = filename;
+        }
+        
+        // 加载原始logo并生成圆形版本
+        const originalImg = new Image();
+        originalImg.onload = function() {
+            // 生成预览
+            const previewCanvas = document.getElementById('canvasPreview');
+            const previewDataUrl = createCircularLogo(previewCanvas, originalImg, 200);
+            document.getElementById('circularPreview').src = previewDataUrl;
+            
+            // 生成不同尺寸的圆形logo
+            const sizes = [
+                {canvas: 'canvas16', preview: 'logo16', download: 'download16', size: 16, filename: 'favicon-16x16.png'},
+                {canvas: 'canvas32', preview: 'logo32', download: 'download32', size: 32, filename: 'favicon-32x32.png'},
+                {canvas: 'canvas64', preview: 'logo64', download: 'download64', size: 64, filename: 'favicon.png'},
+                {canvas: 'canvas128', preview: 'logo128', download: 'download128', size: 128, filename: 'logo-circular.png'}
+            ];
+            
+            sizes.forEach(item => {
+                const canvas = document.getElementById(item.canvas);
+                const dataUrl = createCircularLogo(canvas, originalImg, item.size);
+                document.getElementById(item.preview).src = dataUrl;
+                setupDownload(item.download, dataUrl, item.filename);
+            });
+        };
+        
+        originalImg.src = 'favicon.png';
+        
+        // 自动下载功能
+        function autoDownloadAll() {
+            setTimeout(() => {
+                document.getElementById('download16').click();
+            }, 500);
+            setTimeout(() => {
+                document.getElementById('download32').click();
+            }, 1000);
+            setTimeout(() => {
+                document.getElementById('download64').click();
+            }, 1500);
+        }
+        
+        // 添加自动下载按钮
+        const autoBtn = document.createElement('button');
+        autoBtn.textContent = '一键下载所有尺寸';
+        autoBtn.className = 'btn';
+        autoBtn.onclick = autoDownloadAll;
+        document.querySelector('.download-section').appendChild(autoBtn);
+    </script>
+</body>
+</html>

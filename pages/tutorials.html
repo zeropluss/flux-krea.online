@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Complete FLUX.1 Krea tutorials from beginner to expert level. Learn installation, configuration, prompt engineering, advanced techniques, and API integration. Step-by-step guides for ComfyUI, Python, and professional workflows.">
+    <meta name="keywords" content="FLUX.1 Krea tutorials, AI image generation guide, ComfyUI workflow, prompt engineering, installation guide, API integration, machine learning tutorial">
+    <meta name="author" content="FLUX Krea Online">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="FLUX.1 Krea Tutorials - Complete Learning Path">
+    <meta property="og:description" content="Master FLUX.1 Krea with comprehensive tutorials covering installation, usage, and advanced techniques">
+    <meta property="og:image" content="https://flux-krea.online/assets/images/tutorials-og.jpg">
+    <meta property="og:url" content="https://flux-krea.online/pages/tutorials.html">
+    <meta property="og:type" content="article">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://flux-krea.online/pages/tutorials.html">
+    
+    <!-- Stylesheets -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/main.css">
+    
+    <!-- Analytics Code -->
+    <script defer data-domain="flux-krea.online" src="https://click.pageview.click/js/script.js"></script>
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-CKP9HQ563Z"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-CKP9HQ563Z');
+    </script>
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "FLUX.1 Krea Complete Tutorial Guide",
+        "description": "Comprehensive tutorial covering FLUX.1 Krea installation, usage, and advanced techniques",
+        "author": {
+            "@type": "Organization",
+            "name": "FLUX Krea Online"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "FLUX Krea Online"
+        },
+        "datePublished": "2024-08-01",
+        "dateModified": "2025-01-03"
+    }
+    </script>
+    
+    <title>FLUX.1 Krea Tutorials - Complete Learning Path | FLUX Krea Online</title>
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="../index.html" class="logo">
+                <img src="../favicon.png" alt="FLUX.1 Krea" style="height: 40px; width: 40px; vertical-align: middle;">
+                <span style="margin-left: 0.5rem; font-weight: 700; color: var(--primary-color);">FLUX.1 Krea</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="features.html" class="nav-link">Features</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="tutorials.html" class="nav-link" style="color: var(--primary-color);">Tutorials</a></li>
+                <li><a href="download.html" class="nav-link">Download</a></li>
+                <li><a href="api.html" class="nav-link">API</a></li>
+                <li><a href="community.html" class="nav-link">Community</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Page Title Section -->
+    <section class="hero" style="padding: 6rem 0 4rem; margin-top: 80px;">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">FLUX.1 Krea Tutorial Guide</h1>
+                <p class="hero-subtitle">
+                    Master the art of AI image generation with FLUX.1 Krea. From basic installation to advanced techniques, 
+                    our comprehensive tutorials will help you quickly become a proficient user and unlock the full potential 
+                    of this revolutionary open-source model.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Experience Section -->
+    <section class="section" style="padding: 2rem 0; background: var(--bg-secondary);">
+        <div class="container">
+            <div class="card" style="max-width: 800px; margin: 0 auto; text-align: center; padding: 2.5rem; border: 2px solid var(--primary-color); background: linear-gradient(135deg, rgba(99, 102, 241, 0.1), transparent);">
+                <div style="font-size: 3rem; margin-bottom: 1rem;">🚀</div>
+                <h2 style="font-size: 1.8rem; margin-bottom: 1rem; color: var(--primary-color);">Quick Start - Online Experience</h2>
+                <p style="color: var(--text-secondary); margin-bottom: 2rem; line-height: 1.6;">
+                    Want to experience FLUX.1 Krea immediately? No installation or configuration required! 
+                    Start your AI image generation journey directly in your browser. This is the perfect starting point for learning and testing.
+                </p>
+                <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+                    <a href="https://black-forest-labs-flux-1-krea-dev.hf.space" 
+                       target="_blank" 
+                       rel="noopener" 
+                       class="btn btn-primary" 
+                       style="padding: 1rem 2rem; font-size: 1.1rem;">
+                        🚀 Try Online Now
+                    </a>
+                    <a href="#beginner" class="btn btn-outline">View Installation Guide</a>
+                </div>
+                <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 1rem;">
+                    Recommended: Try online first, then choose local installation based on your needs
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Path Navigation -->
+    <section class="section" style="padding: 2rem 0;">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: 2rem;">
+                <h2 style="font-size: 1.5rem; margin-bottom: 1rem;">Choose Your Learning Path</h2>
+                <div class="filter-buttons" style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+                    <button class="btn btn-outline tutorial-nav active" data-target="beginner">Beginner</button>
+                    <button class="btn btn-outline tutorial-nav" data-target="intermediate">Intermediate</button>
+                    <button class="btn btn-outline tutorial-nav" data-target="advanced">Advanced</button>
+                    <button class="btn btn-outline tutorial-nav" data-target="development">Development</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tutorial Content -->
+    <section class="section">
+        <div class="container">
+            <!-- Beginner Level -->
+            <div id="beginner" class="tutorial-section active">
+                <h2 class="section-title">Beginner: Getting Started</h2>
+                <p class="section-subtitle">
+                    Perfect for newcomers to AI image generation. Learn the basics of FLUX.1 Krea and create your first images.
+                </p>
+                
+                <div class="grid grid-1" style="gap: 2rem; margin-top: 3rem;">
+                    <div class="card">
+                        <h3 class="card-title">1. System Requirements</h3>
+                        <div class="card-content">
+                            <p>Before starting with FLUX.1 Krea, ensure your system meets the basic requirements.</p>
+                            
+                            <div style="background: var(--bg-secondary); padding: 1.5rem; border-radius: 0.5rem; margin: 1.5rem 0;">
+                                <h4 style="margin-bottom: 1rem; color: var(--primary-color);">Minimum Requirements:</h4>
+                                <ul style="margin: 0; padding-left: 1.5rem;">
+                                    <li><strong>GPU:</strong> 8GB VRAM (NVIDIA RTX 3070 or equivalent)</li>
+                                    <li><strong>RAM:</strong> 16GB system memory</li>
+                                    <li><strong>Storage:</strong> 20GB free space for model files</li>
+                                    <li><strong>Python:</strong> Version 3.8 or higher</li>
+                                    <li><strong>Operating System:</strong> Windows 10/11, Linux (Ubuntu 20.04+), macOS</li>
+                                </ul>
+                            </div>
+                            
+                            <div style="background: var(--bg-accent); padding: 1.5rem; border-radius: 0.5rem;">
+                                <h4 style="margin-bottom: 1rem; color: var(--success-color);">Recommended Setup:</h4>
+                                <ul style="margin: 0; padding-left: 1.5rem;">
+                                    <li><strong>GPU:</strong> 16GB+ VRAM (RTX 4080/4090 or better)</li>
+                                    <li><strong>RAM:</strong> 32GB+ for optimal performance</li>
+                                    <li><strong>Storage:</strong> SSD with 50GB+ free space</li>
+                                    <li><strong>Internet:</strong> Stable connection for model downloads</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <h3 class="card-title">2. ComfyUI Installation (Recommended for Beginners)</h3>
+                        <div class="card-content">
+                            <p>ComfyUI provides the most user-friendly interface for FLUX.1 Krea. Follow these steps for easy installation:</p>
+                            
+                            <div style="background: var(--bg-dark); padding: 1.5rem; border-radius: 0.5rem; margin: 1.5rem 0; overflow-x: auto;">
+                                <div style="color: var(--text-white); font-family: 'Courier New', monospace; font-size: 0.9rem; line-height: 1.6;">
+                                    # Step 1: Download ComfyUI<br>
+                                    git clone https://github.com/comfyanonymous/ComfyUI.git<br>
+                                    cd ComfyUI<br><br>
+                                    
+                                    # Step 2: Install dependencies<br>
+                                    pip install -r requirements.txt<br><br>
+                                    
+                                    # Step 3: Download FLUX.1 Krea model<br>
+                                    # Place model files in models/checkpoints/ directory
+                                </div>
+                            </div>
+                            
+                            <div style="background: var(--bg-secondary); padding: 1.5rem; border-radius: 0.5rem;">
+                                <h4 style="margin-bottom: 1rem; color: var(--primary-color);">💡 Pro Tip:</h4>
+                                <p style="margin: 0;">Use the online experience first to familiarise yourself with FLUX.1 Krea's capabilities before setting up locally.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <h3 class="card-title">3. Your First Image Generation</h3>
+                        <div class="card-content">
+                            <p>Let's create your first image with FLUX.1 Krea using a simple, effective prompt:</p>
+                            
+                            <div style="background: var(--bg-accent); padding: 1.5rem; border-radius: 0.5rem; margin: 1.5rem 0;">
+                                <h4 style="margin-bottom: 1rem; color: var(--primary-color);">Example Prompt:</h4>
+                                <div style="background: white; padding: 1rem; border-radius: 0.25rem; font-style: italic; border-left: 4px solid var(--primary-color);">
+                                    "A professional headshot of a confident businesswoman in a modern office, natural lighting, photorealistic, high quality"
+                                </div>
+                            </div>
+                            
+                            <div style="background: var(--bg-secondary); padding: 1.5rem; border-radius: 0.5rem;">
+                                <h4 style="margin-bottom: 1rem;">Basic Settings:</h4>
+                                <ul style="margin: 0; padding-left: 1.5rem;">
+                                    <li><strong>Resolution:</strong> 1024x1024 (square format)</li>
+                                    <li><strong>Steps:</strong> 20-30 (good balance of quality and speed)</li>
+                                    <li><strong>Guidance Scale:</strong> 7-8 (moderate prompt adherence)</li>
+                                    <li><strong>Seed:</strong> Random (for varied results)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Intermediate Level -->
+            <div id="intermediate" class="tutorial-section" style="display: none;">
+                <h2 class="section-title">Intermediate: Advanced Techniques</h2>
+                <p class="section-subtitle">
+                    Ready to take your skills further? Learn advanced prompt engineering and workflow optimisation.
+                </p>
+                
+                <div class="grid grid-2" style="gap: 2rem; margin-top: 3rem;">
+                    <div class="card">
+                        <h3 class="card-title">Advanced Prompt Engineering</h3>
+                        <div class="card-content">
+                            <p>Master the art of crafting detailed prompts for specific styles and results:</p>
+                            
+                            <div style="margin: 1.5rem 0;">
+                                <h4 style="color: var(--primary-color);">Portrait Photography:</h4>
+                                <div style="background: var(--bg-secondary); padding: 1rem; border-radius: 0.25rem; font-size: 0.9rem; font-style: italic;">
+                                    "Professional headshot of [subject description], [clothing/style], [environment], [lighting type], shot with [camera/lens], [mood/emotion], photorealistic, high detail, professional photography"
+                                </div>
+                            </div>
+                            
+                            <div style="margin: 1.5rem 0;">
+                                <h4 style="color: var(--primary-color);">Landscape Photography:</h4>
+                                <div style="background: var(--bg-secondary); padding: 1rem; border-radius: 0.25rem; font-size: 0.9rem; font-style: italic;">
+                                    "[Time of day] [landscape type], [weather conditions], [specific elements], [camera angle], [lens type], [artistic style], professional nature photography, award-winning"
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <h3 class="card-title">Parameter Optimisation</h3>
+                        <div class="card-content">
+                            <p>Fine-tune generation parameters for different use cases:</p>
+                            
+                            <div style="background: var(--bg-secondary); padding: 1.5rem; border-radius: 0.5rem;">
+                                <h4 style="margin-bottom: 1rem;">Quality vs Speed Balance:</h4>
+                                <ul style="margin: 0; padding-left: 1.5rem; font-size: 0.9rem;">
+                                    <li><strong>High Quality:</strong> 40-50 steps, guidance 8-10</li>
+                                    <li><strong>Balanced:</strong> 25-35 steps, guidance 7-8</li>
+                                    <li><strong>Fast Preview:</strong> 15-20 steps, guidance 6-7</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Advanced Level -->
+            <div id="advanced" class="tutorial-section" style="display: none;">
+                <h2 class="section-title">Advanced: Professional Workflows</h2>
+                <p class="section-subtitle">
+                    Professional techniques for commercial use, batch processing, and custom model training.
+                </p>
+                
+                <div class="grid grid-1" style="gap: 2rem; margin-top: 3rem;">
+                    <div class="card">
+                        <h3 class="card-title">Commercial Workflow Setup</h3>
+                        <div class="card-content">
+                            <p>Optimise FLUX.1 Krea for professional commercial use:</p>
+                            
+                            <div style="background: var(--bg-dark); padding: 1.5rem; border-radius: 0.5rem; margin: 1.5rem 0; overflow-x: auto;">
+                                <div style="color: var(--text-white); font-family: 'Courier New', monospace; font-size: 0.9rem; line-height: 1.6;">
+                                    # Professional batch processing script<br>
+                                    import torch<br>
+                                    from diffusers import FluxPipeline<br><br>
+                                    
+                                    # Load model with optimisations<br>
+                                    pipe = FluxPipeline.from_pretrained(<br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;"black-forest-labs/FLUX.1-Krea-dev",<br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;torch_dtype=torch.bfloat16<br>
+                                    )<br>
+                                    pipe.enable_model_cpu_offload()
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Development Level -->
+            <div id="development" class="tutorial-section" style="display: none;">
+                <h2 class="section-title">Development: API Integration</h2>
+                <p class="section-subtitle">
+                    Integrate FLUX.1 Krea into your applications with our comprehensive API guides.
+                </p>
+                
+                <div class="grid grid-2" style="gap: 2rem; margin-top: 3rem;">
+                    <div class="card">
+                        <h3 class="card-title">Python SDK Integration</h3>
+                        <div class="card-content">
+                            <div style="background: var(--bg-dark); padding: 1.5rem; border-radius: 0.5rem; overflow-x: auto;">
+                                <div style="color: var(--text-white); font-family: 'Courier New', monospace; font-size: 0.9rem; line-height: 1.6;">
+                                    from flux_krea import FluxKrea<br><br>
+                                    
+                                    # Initialise client<br>
+                                    client = FluxKrea()<br><br>
+                                    
+                                    # Generate image<br>
+                                    result = client.generate(<br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;prompt="Your prompt here",<br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;width=1024,<br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;height=1024,<br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;steps=30<br>
+                                    )
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <h3 class="card-title">REST API Usage</h3>
+                        <div class="card-content">
+                            <div style="background: var(--bg-dark); padding: 1.5rem; border-radius: 0.5rem; overflow-x: auto;">
+                                <div style="color: var(--text-white); font-family: 'Courier New', monospace; font-size: 0.9rem; line-height: 1.6;">
+                                    curl -X POST \<br>
+                                    &nbsp;&nbsp;-H "Content-Type: application/json" \<br>
+                                    &nbsp;&nbsp;-d '{<br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;"prompt": "Your prompt",<br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;"width": 1024,<br>
+                                    &nbsp;&nbsp;&nbsp;&nbsp;"height": 1024<br>
+                                    &nbsp;&nbsp;}' \<br>
+                                    &nbsp;&nbsp;https://api.flux-krea.online/generate
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="section-title" style="color: white;">Start Your FLUX.1 Krea Learning Journey</h2>
+                <p style="color: rgba(255, 255, 255, 0.9); font-size: 1.2rem; margin-bottom: 2rem;">
+                    Ready to master AI image generation? Begin with our step-by-step tutorials and unlock your creative potential.
+                </p>
+                <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                    <a href="https://black-forest-labs-flux-1-krea-dev.hf.space" 
+                       target="_blank" 
+                       rel="noopener" 
+                       class="btn btn-outline" 
+                       style="border-color: white; color: white;">
+                        Try Online First
+                    </a>
+                    <a href="download.html" 
+                       class="btn" 
+                       style="background: white; color: var(--primary-color);">
+                        Download & Install
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>FLUX.1 Krea</h3>
+                    <p>Revolutionary open-source AI image generation model delivering photorealistic results.</p>
+                    <div class="social-links">
+                        <a href="https://github.com/krea-ai/flux-krea" target="_blank" rel="noopener">GitHub</a>
+                        <a href="https://huggingface.co/black-forest-labs/FLUX.1-Krea-dev" target="_blank" rel="noopener">HuggingFace</a>
+                        <a href="mailto:contact@flux-krea.online">Contact</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Features</h4>
+                    <ul>
+                        <li><a href="features.html">Core Features</a></li>
+                        <li><a href="gallery.html">Image Gallery</a></li>
+                        <li><a href="tutorials.html">Tutorials</a></li>
+                        <li><a href="api.html">API Documentation</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="download.html">Download</a></li>
+                        <li><a href="community.html">Community</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="../sitemap.xml">Sitemap</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms-of-service.html">Terms of Service</a></li>
+                        <li><a href="cookie-policy.html">Cookie Policy</a></li>
+                        <li><a href="../robots.txt">Robots.txt</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 FLUX Krea Online. Open-source AI image generation model.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../assets/js/main.js"></script>
+    
+    <!-- Tutorial Navigation Script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const navButtons = document.querySelectorAll('.tutorial-nav');
+            const sections = document.querySelectorAll('.tutorial-section');
+            
+            navButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const target = this.getAttribute('data-target');
+                    
+                    // Update active button
+                    navButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    // Show target section
+                    sections.forEach(section => {
+                        section.style.display = 'none';
+                        section.classList.remove('active');
+                    });
+                    
+                    const targetSection = document.getElementById(target);
+                    if (targetSection) {
+                        targetSection.style.display = 'block';
+                        targetSection.classList.add('active');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+    "name": "FLUX.1 Krea - AI Image Generation Model",
+    "short_name": "FLUX Krea",
+    "description": "Revolutionary open-source AI image generation model delivering photorealistic results",
+    "icons": [
+        {
+            "src": "android-chrome-192x192-circular.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "android-chrome-512x512-circular.png", 
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ],
+    "theme_color": "#6366f1",
+    "background_color": "#0f172a",
+    "display": "standalone",
+    "orientation": "portrait",
+    "start_url": "/",
+    "scope": "/",
+    "lang": "en-US",
+    "categories": ["productivity", "education", "technology", "graphics", "developer"]
+}
