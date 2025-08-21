@@ -736,3 +736,335 @@ img[data-src].loaded {
 .p-3 { padding: 1rem; }
 .p-4 { padding: 1.5rem; }
 .p-5 { padding: 3rem; }
+
+/* ===== Blog文章样式优化 ===== */
+.content {
+  line-height: 1.8;
+  color: var(--text-primary);
+}
+
+.content h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 3rem 0 1.5rem 0;
+  color: var(--text-primary);
+  position: relative;
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.content h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 2.5rem 0 1rem 0;
+  color: var(--text-primary);
+}
+
+.content h4 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 2rem 0 1rem 0;
+  color: var(--text-primary);
+}
+
+.content p {
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.content ul, .content ol {
+  margin: 1.5rem 0;
+  padding-left: 2rem;
+}
+
+.content li {
+  margin-bottom: 0.75rem;
+  line-height: 1.7;
+}
+
+.content strong {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* 代码块优化样式 */
+.code-block {
+  background: linear-gradient(135deg, var(--bg-tertiary), var(--bg-secondary));
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  padding: 1.5rem;
+  margin: 2rem 0;
+  font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
+  position: relative;
+  box-shadow: var(--shadow-md);
+  backdrop-filter: blur(10px);
+}
+
+.code-block::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--primary-light), transparent);
+  opacity: 0.5;
+}
+
+.code-block h4 {
+  margin: 0 0 1rem 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+/* 示例块样式 */
+.example, .examples-grid .example {
+  background: linear-gradient(135deg, var(--bg-glass), rgba(99, 102, 241, 0.02));
+  border: 1px solid var(--border-accent);
+  border-radius: var(--border-radius);
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+  position: relative;
+  backdrop-filter: blur(10px);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.example:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--primary-color);
+}
+
+.example::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--primary-light), transparent);
+  opacity: 0;
+  transition: var(--transition);
+}
+
+.example:hover::before {
+  opacity: 1;
+}
+
+.example h4 {
+  margin: 0 0 1rem 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+.example p {
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.example ul {
+  margin: 1rem 0 0 0;
+  padding-left: 1.5rem;
+}
+
+.example li {
+  margin-bottom: 0.5rem;
+  line-height: 1.6;
+}
+
+/* 对比样式 */
+.comparison {
+  margin: 2rem 0;
+}
+
+.comparison > div {
+  padding: 1.5rem;
+  border-radius: var(--border-radius);
+  border: 1px solid transparent;
+  position: relative;
+  transition: var(--transition);
+}
+
+.comparison > div:first-child {
+  background: linear-gradient(135deg, rgba(239, 68, 68, 0.05), rgba(239, 68, 68, 0.02));
+  border-color: rgba(239, 68, 68, 0.2);
+}
+
+.comparison > div:last-child {
+  background: linear-gradient(135deg, rgba(34, 197, 94, 0.05), rgba(34, 197, 94, 0.02));
+  border-color: rgba(34, 197, 94, 0.2);
+}
+
+.comparison h4 {
+  margin: 0 0 1rem 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+/* 表格样式 */
+.content table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin: 2rem 0;
+  background: var(--bg-glass);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  backdrop-filter: blur(10px);
+}
+
+.content thead {
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+}
+
+.content thead th {
+  color: white;
+  font-weight: 600;
+  padding: 1rem;
+  text-align: left;
+  font-size: 0.95rem;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.content tbody tr {
+  border-bottom: 1px solid var(--border-light);
+  transition: var(--transition);
+}
+
+.content tbody tr:hover {
+  background: rgba(99, 102, 241, 0.02);
+  transform: translateX(2px);
+}
+
+.content tbody td {
+  padding: 1rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.content tbody td:first-child {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* 文章元信息样式 */
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.meta time {
+  font-weight: 500;
+}
+
+.meta span {
+  opacity: 0.7;
+}
+
+/* 相关文章样式 */
+.related-articles {
+  margin-top: 4rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.related-articles h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: var(--text-primary);
+}
+
+.related-articles .card {
+  transition: var(--transition);
+  text-decoration: none;
+  color: inherit;
+}
+
+.related-articles .card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--primary-color);
+}
+
+.related-articles .card:hover .card-title {
+  color: var(--primary-color);
+}
+
+/* 引用块样式 */
+.content blockquote {
+  border-left: 4px solid var(--primary-color);
+  margin: 2rem 0;
+  padding: 1.5rem 2rem;
+  background: linear-gradient(90deg, rgba(99, 102, 241, 0.05), transparent);
+  border-radius: 0 var(--border-radius) var(--border-radius) 0;
+  font-style: italic;
+  position: relative;
+}
+
+.content blockquote::before {
+  content: '"';
+  font-size: 4rem;
+  color: var(--primary-color);
+  opacity: 0.3;
+  position: absolute;
+  top: -0.5rem;
+  left: 0.5rem;
+  font-family: serif;
+}
+
+.content blockquote p {
+  margin-bottom: 0;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+
+/* 响应式调整 */
+@media (max-width: 768px) {
+  .content h2 {
+    font-size: 1.75rem;
+  }
+  
+  .content h3 {
+    font-size: 1.35rem;
+  }
+  
+  .content h4 {
+    font-size: 1.2rem;
+  }
+  
+  .content p {
+    font-size: 1rem;
+  }
+  
+  .comparison {
+    display: block !important;
+  }
+  
+  .comparison > div {
+    margin-bottom: 1rem;
+  }
+  
+  .content table {
+    font-size: 0.85rem;
+  }
+  
+  .content thead th,
+  .content tbody td {
+    padding: 0.75rem;
+  }
+}
